@@ -85,7 +85,7 @@ Username: admin
 Password: 1234
 
 # Register a New Account
-Open register.php
+Open register.html
 Fill in the registration form
 Login using the registered account
 
